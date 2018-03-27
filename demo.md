@@ -28,6 +28,8 @@ expected worst-case time complexity is O(N);
 expected worst-case space complexity is O(N), beyond input storage (not counting the storage required for input arguments).
 
 
+> Detected time complexity: O(N) or O(N * log(N))
+
     
     public int solution(int[] A) {
         Vector<Integer> box = new Vector<Integer>(); 
